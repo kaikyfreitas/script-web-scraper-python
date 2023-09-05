@@ -1,0 +1,546 @@
+{
+    "timestamp": "2025-09-14T16:19:00.988385",
+    "story_count": 90,
+    "stories": [
+        {
+            "title": "Writing an operating system kernel from scratch",
+            "link": "https://popovicu.com/posts/writing-an-operating-system-kernel-from-scratch/",
+            "author": "Bogdanp",
+            "score": 130
+        },
+        {
+            "title": "Models of European metro stations",
+            "link": "http://stations.albertguillaumes.cat/",
+            "author": "tcumulus",
+            "score": 573
+        },
+        {
+            "title": "Why We Spiral",
+            "link": "https://behavioralscientist.org/why-we-spiral/",
+            "author": "gmays",
+            "score": 85
+        },
+        {
+            "title": "You're a Slow Thinker. Now What?",
+            "link": "https://chillphysicsenjoyer.substack.com/p/youre-a-slow-thinker-now-what",
+            "author": "sebg",
+            "score": 73
+        },
+        {
+            "title": "Accelerated Game of Life with CUDA / Triton",
+            "link": "https://www.boristhebrave.com/2025/09/11/accelerated-game-of-life-with-cuda-triton/",
+            "author": "BorisTheBrave",
+            "score": 12
+        },
+        {
+            "title": "Nicu's test website made with SVG (2007)",
+            "link": "https://svg.nicubunu.ro/",
+            "author": "caminanteblanco",
+            "score": 106
+        },
+        {
+            "title": "Repetitive negative thinking associated with cognitive decline in older adults",
+            "link": "https://bmcpsychiatry.biomedcentral.com/articles/10.1186/s12888-025-06815-2",
+            "author": "redbell",
+            "score": 124
+        },
+        {
+            "title": "Bank of Thailand freezes 3M accounts, sets daily transfer limits to curb fraud",
+            "link": "https://www.thaienquirer.com/57752/bot-freezes-3-million-accounts-sets-daily-transfer-limits-of-50000-200000-baht-to-curb-6-billion-baht-scam-losses/",
+            "author": "walterbell",
+            "score": 150
+        },
+        {
+            "title": "Observable Notebooks Data Loaders",
+            "link": "https://observablehq.com/notebook-kit/data-loaders",
+            "author": "mbostock",
+            "score": 44
+        },
+        {
+            "title": "CorentinJ: Real-Time Voice Cloning (2021)",
+            "link": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
+            "author": "redbell",
+            "score": 69
+        },
+        {
+            "title": "Read to Forget",
+            "link": "https://mo42.bearblog.dev/read-to-forget/",
+            "author": "diymaker",
+            "score": 64
+        },
+        {
+            "title": "Geedge and MESA leak: Analyzing the great firewall’s largest document leak",
+            "link": "https://gfw.report/blog/geedge_and_mesa_leak/en/",
+            "author": "yourapostasy",
+            "score": 338
+        },
+        {
+            "title": "SpikingBrain 7B – More efficient than classic LLMs",
+            "link": "https://github.com/BICLab/SpikingBrain-7B",
+            "author": "somethingsome",
+            "score": 118
+        },
+        {
+            "title": "A single, 'naked' black hole confounds theories of the young cosmos",
+            "link": "https://www.quantamagazine.org/a-single-naked-black-hole-rewrites-the-history-of-the-universe-20250912/",
+            "author": "pykello",
+            "score": 148
+        },
+        {
+            "title": "Fukushima Insects Tested for Cognition",
+            "link": "https://news.cnrs.fr/articles/fukushima-insects-tested-for-cognition",
+            "author": "nis0s",
+            "score": 86
+        },
+        {
+            "title": "macOS Tahoe is certified Unix 03 [pdf]",
+            "link": "https://www.opengroup.org/openbrand/certificates/1223p.pdf",
+            "author": "john_alan",
+            "score": 156
+        },
+        {
+            "title": "Two Slice, a font that's only 2px tall",
+            "link": "https://joefatula.com/twoslice.html",
+            "author": "JdeBP",
+            "score": 462
+        },
+        {
+            "title": "Refurb Weekend: Silicon Graphics Indigo² Impact 10000",
+            "link": "http://oldvcr.blogspot.com/2025/09/refurb-weekend-silicon-graphics-indigo.html",
+            "author": "Bogdanp",
+            "score": 134
+        },
+        {
+            "title": "Show HN: A store that generates products from anything you type in search",
+            "link": "https://anycrap.shop/",
+            "author": "kafked",
+            "score": 994
+        },
+        {
+            "title": "MIT-MC CP/M archive files, 1979-1984",
+            "link": "https://github.com/MITDDC/cpmarchive-1979-1984",
+            "author": "elvis70",
+            "score": 51
+        },
+        {
+            "title": "High Altitude Living – 8,000 ft and above (2021)",
+            "link": "https://studioq.com/blog/2021/5/30/high-altitude-living-8000-ft-and-above-2450-meters",
+            "author": "walterbell",
+            "score": 70
+        },
+        {
+            "title": "Pass: Unix Password Manager",
+            "link": "https://www.passwordstore.org/",
+            "author": "Bogdanp",
+            "score": 290
+        },
+        {
+            "title": "Gemini (2023)",
+            "link": "https://geminiquickst.art/",
+            "author": "jhanschoo",
+            "score": 65
+        },
+        {
+            "title": "Dynamic Bird Migration Map",
+            "link": "https://explorer.audubon.org/explore/species?sidebar=expand",
+            "author": "skadamat",
+            "score": 71
+        },
+        {
+            "title": "The Socratic Journal Method: A Simple Journaling Method That Works",
+            "link": "https://mindthenerd.com/the-socratic-journal-method-a-simple-journaling-method-that-actually-works/",
+            "author": "surprisetalk",
+            "score": 172
+        },
+        {
+            "title": "Will AI be the basis of many future industrial fortunes, or a net loser?",
+            "link": "https://joincolossus.com/article/ai-will-not-make-you-rich/",
+            "author": "saucymew",
+            "score": 199
+        },
+        {
+            "title": "The unreasonable effectiveness of modern sort algorithms",
+            "link": "https://github.com/Voultapher/sort-research-rs/blob/main/writeup/unreasonable/text.md",
+            "author": "Voultapher",
+            "score": 126
+        },
+        {
+            "title": "How the restoration of ancient Babylon is drawing tourists back to Iraq",
+            "link": "https://www.theartnewspaper.com/2025/09/12/how-the-restoration-of-ancient-babylon-is-helping-to-draw-tourists-back-to-iraq",
+            "author": "leoh",
+            "score": 105
+        },
+        {
+            "title": "Introduction to GrapheneOS",
+            "link": "https://dataswamp.org/~solene/2025-01-12-intro-to-grapheneos.html",
+            "author": "renehsz",
+            "score": 85
+        },
+        {
+            "title": "AMD’s RDNA4 GPU architecture",
+            "link": "https://chipsandcheese.com/p/amds-rdna4-gpu-architecture-at-hot",
+            "author": "rbanffy",
+            "score": 157
+        },
+        {
+            "title": "486Tang – 486 on a credit-card-sized FPGA board",
+            "link": "https://nand2mario.github.io/posts/2025/486tang_486_on_a_credit_card_size_fpga_board/",
+            "author": "bitbrewer",
+            "score": 193
+        },
+        {
+            "title": "A Trick for Backpropagation of Linear Transformations",
+            "link": "https://tripplyons.com/blog/backprop-trick",
+            "author": "tripplyons",
+            "score": 63
+        },
+        {
+            "title": "Young activists who toppled Nepal's government now picking new leaders",
+            "link": "https://www.reuters.com/world/asia-pacific/young-activists-who-toppled-nepals-government-now-picking-new-leaders-2025-09-14/",
+            "author": "JumpCrisscross",
+            "score": 10
+        },
+        {
+            "title": "Myocardial infarction may be an infectious disease",
+            "link": "https://www.tuni.fi/en/news/myocardial-infarction-may-be-infectious-disease",
+            "author": "DaveZale",
+            "score": 476
+        },
+        {
+            "title": "The PC was never a true 'IBMer'",
+            "link": "https://thechipletter.substack.com/p/the-pc-was-never-a-true-ibmer",
+            "author": "klelatti",
+            "score": 52
+        },
+        {
+            "title": "RIP pthread_cancel",
+            "link": "https://eissing.org/icing/posts/rip_pthread_cancel/",
+            "author": "robin_reala",
+            "score": 224
+        },
+        {
+            "title": "The case against social media is stronger than you think",
+            "link": "https://arachnemag.substack.com/p/the-case-against-social-media-is",
+            "author": "ingve",
+            "score": 321
+        },
+        {
+            "title": "My first impressions of Gleam",
+            "link": "https://mtlynch.io/notes/gleam-first-impressions/",
+            "author": "AlexeyBrin",
+            "score": 220
+        },
+        {
+            "title": "Four-year wedding crasher mystery solved",
+            "link": "https://www.theguardian.com/uk-news/2025/sep/12/wedding-crasher-mystery-solved-four-years-bride-scotland",
+            "author": "wallflower",
+            "score": 340
+        },
+        {
+            "title": "Adding OR logic forced us to confront why users preferred raw SQL",
+            "link": "https://signoz.io/blog/query-builder-v5/",
+            "author": "ak_builds",
+            "score": 78
+        },
+        {
+            "title": "How Ruby executes JIT code",
+            "link": "https://railsatscale.com/2025-09-08-how-ruby-executes-jit-code-the-hidden-mechanics-behind-the-magic/",
+            "author": "ciconia",
+            "score": 139
+        },
+        {
+            "title": "Safe C++ proposal is not being continued",
+            "link": "https://sibellavia.lol/posts/2025/09/safe-c-proposal-is-not-being-continued/",
+            "author": "charles_irl",
+            "score": 174
+        },
+        {
+            "title": "Recreating the US/* time zone situation",
+            "link": "https://rachelbythebay.com/w/2025/09/12/tz/",
+            "author": "move-on-by",
+            "score": 116
+        },
+        {
+            "title": "Lexy: A parser combinator library for C++17",
+            "link": "https://github.com/foonathan/lexy",
+            "author": "klaussilveira",
+            "score": 62
+        },
+        {
+            "title": "Eye drops could replace glasses or surgery for longsightedness, study says",
+            "link": "https://www.theguardian.com/society/2025/sep/14/eye-drops-could-replace-glasses-surgery-longsighted-study",
+            "author": "giuliomagnifico",
+            "score": 3
+        },
+        {
+            "title": "Cat Aquariums",
+            "link": "https://cataquariums.com/",
+            "author": "robin_reala",
+            "score": 119
+        },
+        {
+            "title": "Show HN: CLAVIER-36 – A programming environment for generative music",
+            "link": "https://clavier36.com/p/LtZDdcRP3haTWHErgvdM",
+            "author": "river_dillon",
+            "score": 136
+        },
+        {
+            "title": "Where did DNSSEC go wrong?",
+            "link": "https://blog.apnic.net/2024/07/05/where-did-dnssec-go-wrong/",
+            "author": "fanf2",
+            "score": 4
+        },
+        {
+            "title": "Open Source SDR Ham Transceiver Prototype",
+            "link": "https://m17project.org/2025/08/18/first-linht-tests/",
+            "author": "crcastle",
+            "score": 110
+        },
+        {
+            "title": "The Software Engineers Paid to Fix Vibe Coded Messes",
+            "link": "https://www.404media.co/the-software-engineers-paid-to-fix-vibe-coded-messes/",
+            "author": "zdw",
+            "score": 74
+        },
+        {
+            "title": "Orange rivers signal toxic shift in Arctic wilderness",
+            "link": "https://news.ucr.edu/articles/2025/09/08/orange-rivers-signal-toxic-shift-arctic-wilderness",
+            "author": "hbcondo714",
+            "score": 103
+        },
+        {
+            "title": "EPA Seeks to Eliminate Critical PFAS Drinking Water Protections",
+            "link": "https://earthjustice.org/press/2025/epa-seeks-to-roll-back-pfas-drinking-water-rules-keeping-millions-exposed-to-toxic-forever-chemicals-in-tap-water",
+            "author": "enraged_camel",
+            "score": 342
+        },
+        {
+            "title": "Locked-up merchandise is driving customers away",
+            "link": "https://ktla.com/news/nationworld/locked-up-merchandise-is-driving-customers-away/",
+            "author": "Bender",
+            "score": 10
+        },
+        {
+            "title": "Visual programming is stuck on the form",
+            "link": "https://interjectedfuture.com/visual-programming-is-stuck-on-the-form/",
+            "author": "iamwil",
+            "score": 58
+        },
+        {
+            "title": "L1TTL3 PAWS – Cat glider with procedural art and levels in only 13kb",
+            "link": "https://github.com/KilledByAPixel/JS13K2025",
+            "author": "KilledByAPixel",
+            "score": 21
+        },
+        {
+            "title": "The rules behing Rust functions",
+            "link": "https://blog.cuongle.dev/p/the-hidden-rules-behind-rust-functions",
+            "author": "gidellav",
+            "score": 49
+        },
+        {
+            "title": "Can I Give You Some Advice?",
+            "link": "https://nautil.us/can-i-give-you-some-advice-1237219/",
+            "author": "dnetesn",
+            "score": 8
+        },
+        {
+            "title": "Show HN: Ultraplot – A succint wrapper for matplotlib",
+            "link": "https://github.com/Ultraplot/UltraPlot",
+            "author": "cvanelteren",
+            "score": 27
+        },
+        {
+            "title": "Weird CPU architectures, the MOV only CPU (2020)",
+            "link": "https://justanotherelectronicsblog.com/?p=771",
+            "author": "v9v",
+            "score": 114
+        },
+        {
+            "title": "The AI-Scraping Free-for-All Is Coming to an End",
+            "link": "https://nymag.com/intelligencer/article/ai-scraping-free-for-all-by-openai-google-meta-ending.html",
+            "author": "geox",
+            "score": 35
+        },
+        {
+            "title": "UTF-8 is a brilliant design",
+            "link": "https://iamvishnu.com/posts/utf8-is-brilliant-design",
+            "author": "vishnuharidas",
+            "score": 808
+        },
+        {
+            "title": "Magical systems thinking",
+            "link": "https://worksinprogress.co/issue/magical-systems-thinking/",
+            "author": "epb_hn",
+            "score": 286
+        },
+        {
+            "title": "Show HN: Vicinae – A native, Raycast-compatible launcher for Linux",
+            "link": "https://github.com/vicinaehq/vicinae",
+            "author": "aurellius",
+            "score": 166
+        },
+        {
+            "title": "Perceived Age (2024)",
+            "link": "https://sdan.io/blog/perceived-age",
+            "author": "jxmorris12",
+            "score": 73
+        },
+        {
+            "title": "Japan sets record of nearly 100k people aged over 100",
+            "link": "https://www.bbc.com/news/articles/cd07nljlyv0o",
+            "author": "bookofjoe",
+            "score": 339
+        },
+        {
+            "title": "Logfire – OpenTelemetry based tracing SaaS",
+            "link": "https://pydantic.dev/logfire",
+            "author": "RebootStr",
+            "score": 12
+        },
+        {
+            "title": "How to get samples back from Mars",
+            "link": "https://caseyhandmer.wordpress.com/2025/09/13/how-to-get-samples-back-from-mars/",
+            "author": "surprisetalk",
+            "score": 22
+        },
+        {
+            "title": "Perrinn 424 – An open access electric hyper car designed for racing",
+            "link": "https://discover.perrinn.com/home",
+            "author": "pillars",
+            "score": 34
+        },
+        {
+            "title": "Mago: A fast PHP toolchain written in Rust",
+            "link": "https://github.com/carthage-software/mago",
+            "author": "AbuAssar",
+            "score": 153
+        },
+        {
+            "title": "Why are so many young, fit, non-smoking women getting lung cancer?",
+            "link": "https://www.theguardian.com/society/2025/sep/14/lung-cancer-young-fit-non-smoking-women",
+            "author": "n1b0m",
+            "score": 22
+        },
+        {
+            "title": "SkiftOS: A hobby OS built from scratch using C/C++ for ARM, x86, and RISC-V",
+            "link": "https://skiftos.org",
+            "author": "ksec",
+            "score": 457
+        },
+        {
+            "title": "I used standard Emacs extension-points to extend org-mode",
+            "link": "https://edoput.it/2025/04/16/emacs-paradigm-shift.html",
+            "author": "Karrot_Kream",
+            "score": 194
+        },
+        {
+            "title": "Many hard LeetCode problems are easy constraint problems",
+            "link": "https://buttondown.com/hillelwayne/archive/many-hard-leetcode-problems-are-easy-constraint/",
+            "author": "mpweiher",
+            "score": 654
+        },
+        {
+            "title": "Does All Semiconductor Manufacturing Depend on Spruce Pine Quartz? (2024)",
+            "link": "https://www.construction-physics.com/p/does-all-semiconductor-manufacturing",
+            "author": "colinprince",
+            "score": 78
+        },
+        {
+            "title": "An Inline Cache Isn't Just a Cache",
+            "link": "https://www.mgaudet.ca/technical/2018/6/5/an-inline-cache-isnt-just-a-cache",
+            "author": "achierius",
+            "score": 6
+        },
+        {
+            "title": "EFF to court: The Supreme Court must rein in secondary copyright liability",
+            "link": "https://www.eff.org/deeplinks/2025/09/eff-court-supreme-court-must-rein-expansive-secondary-copyright-liability",
+            "author": "walterbell",
+            "score": 109
+        },
+        {
+            "title": "Ollee Watch: Turn your classic Casio watch into a smartwatch",
+            "link": "https://www.olleewatch.com",
+            "author": "wpwd",
+            "score": 22
+        },
+        {
+            "title": "Tips for installing Windows 98 in QEMU/UTM",
+            "link": "https://sporks.space/2025/08/28/tips-for-installing-windows-98-in-qemu-utm/",
+            "author": "Bogdanp",
+            "score": 129
+        },
+        {
+            "title": "AI coding",
+            "link": "https://geohot.github.io//blog/jekyll/update/2025/09/12/ai-coding.html",
+            "author": "abhaynayar",
+            "score": 390
+        },
+        {
+            "title": "Raspberry Pi Synthesizers – How the Pi is transforming synths",
+            "link": "https://www.gearnews.com/raspberry-pi-synthesizers-how-the-pi-is-transforming-synths/",
+            "author": "zdw",
+            "score": 145
+        },
+        {
+            "title": "Equatorial Guinea enforces yearlong internet outage for island that protested",
+            "link": "https://apnews.com/article/equatorial-guinea-internet-shutdown-africa-d7daacc641475743972b33eaffffa4fc",
+            "author": "perihelions",
+            "score": 10
+        },
+        {
+            "title": "Life, work, death and the peasant: Rent and extraction",
+            "link": "https://acoup.blog/2025/09/12/collections-life-work-death-and-the-peasant-part-ivc-rent-and-extraction/",
+            "author": "baud147258",
+            "score": 320
+        },
+        {
+            "title": "An open-source maintainer's guide to saying “no”",
+            "link": "https://www.jlowin.dev/blog/oss-maintainers-guide-to-saying-no",
+            "author": "jlowin",
+            "score": 186
+        },
+        {
+            "title": "How to use Claude Code subagents to parallelize development",
+            "link": "https://zachwills.net/how-to-use-claude-code-subagents-to-parallelize-development/",
+            "author": "zachwills",
+            "score": 273
+        },
+        {
+            "title": "Lessons in disabling RC4 in Active Directory (2021)",
+            "link": "https://syfuhs.net/lessons-in-disabling-rc4-in-active-directory",
+            "author": "speckx",
+            "score": 28
+        },
+        {
+            "title": "‘Overworked, underpaid’ humans train Google’s AI",
+            "link": "https://www.theguardian.com/technology/2025/sep/11/google-gemini-ai-training-humans",
+            "author": "Brajeshwar",
+            "score": 279
+        },
+        {
+            "title": "Show HN: Small Transfers – charge from 0.000001 USD per request for your SaaS",
+            "link": "https://smalltransfers.com/",
+            "author": "strnisa",
+            "score": 179
+        },
+        {
+            "title": "Energy-Based Transformers [video]",
+            "link": "https://www.youtube.com/watch?v=LUQkWzjv2RM",
+            "author": "surprisetalk",
+            "score": 43
+        },
+        {
+            "title": "How FOSS Projects Handle Legal Takedown Requests",
+            "link": "https://f-droid.org/2025/09/10/how-foss-projects-handle-legal-takedown-requests.html",
+            "author": "mkesper",
+            "score": 149
+        },
+        {
+            "title": "World emissions hit record high, but the EU leads trend reversal",
+            "link": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/world-emissions-hit-record-high-eu-leads-trend-reversal-2025-09-09_en",
+            "author": "saubeidl",
+            "score": 55
+        }
+    ]
+}

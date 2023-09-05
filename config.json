@@ -1,0 +1,8 @@
+{
+    "base_url": "https://news.ycombinator.com/",
+    "selectors": {
+        "story_rows": "tr.athing",
+        "title_span": "span.titleline > a",
+        "subtext_span": "span.subline"
+    }
+}
